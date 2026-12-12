@@ -1,4 +1,16 @@
-# FestMesh
+# Find My Friends Offline
+
+Find My Friends Offline este o soluție de partajare a locației care îi ajută pe participanții la festivaluri să-și găsească prietenii chiar și fără semnal la telefon sau acces la internet.
+
+La festivalurile mari, rețelele mobile se suprasolicită adesea, iar aplicațiile obișnuite de comunicare și partajare a locației pot funcționa cu întreruperi. Soluția noastră abordează această problemă combinând GPS, Bluetooth Low Energy (BLE) și comunicația prin ESP-NOW.
+
+Fiecare telefon își determină poziția prin GPS și o transmite prin Bluetooth către cel mai apropiat gateway ESP32. O rețea de gateway-uri instalate pe întreaga suprafață a festivalului distribuie datele de localizare, astfel încât utilizatorii să poată vedea poziția prietenilor pe o hartă interactivă disponibilă offline.
+
+Soluția urmărește să îmbunătățească siguranța participanților, să ajute grupurile să rămână în contact și să le ofere participanților o experiență mai plăcută la festival. Organizatorii pot integra această tehnologie în aplicațiile lor oficiale.
+
+Pentru MVP, ne propunem o eroare mediană de poziționare în aer liber de cel mult 5 metri, o latență de la un capăt la altul a sistemului de sub 10 secunde și actualizări ale poziției la fiecare 1–2 secunde în modul de căutare activă.
+
+Prin eliminarea dependenței de rețelele mobile, Find My Friends Offline își propune să facă evenimentele de amploare mai sigure și mai plăcute și să-i ajute pe participanți să rămână în legătură chiar și atunci când conexiunea la internet se întrerupe.
 
 FestMesh este un prototip Android de hackathon care te ajută să-ți găsești prietenii la festivaluri și la alte evenimente aglomerate. Creezi un grup, îi inviți printr-un cod QR și vezi unde au fost localizați ultima dată, cât de departe sunt și cât de recentă este poziția afișată. Telefoanele fac schimb de poziții prin puncte de acces ESP32, folosind Bluetooth Low Energy (BLE). Schimbul de date funcționează local, fără un server online.
 
